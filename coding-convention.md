@@ -276,4 +276,48 @@ function foo() {
 }
 ```
 
+<br><br>
+### 배열과 객체
+배열과 객체는 반드시 리터럴로 선언한다.<br>
+* 생성자 방식을 사용하는 것보다 가독성이 좋고 속도도 빠르다.
+* 직관적이다.
+* 자바스트립트 엔진이 리터럴 표기법에 더 최적화 되어있다.
+
+[배열]
+```javascript
+// Good
+var emptyArr = [];
+var arr = [1, 2, 3, 4, 5];
+
+// Bad
+var emptyArr = new Array();
+var arr = new Array(1, 2, 3, 4, 5);
+```
+[객체]
+```javascript
+// Good
+var emptyObj = {};
+var obj = {
+    pro1: 'val1',
+    pro2: 'val2'
+};
+
+// Bad
+var emptyObj = new Object();
+var obj = new Object();
+
+// 추가: 객체의 프로퍼티가 1개인 경우에만 한줄 정의를 허용한다.
+// Good
+var obj = {foo: 'a'};
+
+// Good
+var obj = {
+    foo: 'a'
+}
+
+// Bad
+var obj = {foo: 'a', bar: 'b'}
+```
+
+
 ***
