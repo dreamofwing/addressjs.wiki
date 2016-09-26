@@ -10,7 +10,6 @@
 test method의 경우 testing framework를 이용하는게 일반적이며, 보통 [Jasmine](http://jasmine.github.io/), [Mocha](http://mochajs.org/), [QUnit](https://qunitjs.com/) 등의 테스트 프레임워크가 있다.<br>
 이 프로젝트에서는 가장 많이 쓰이는 Jasmine을 이용할 예정이다.<br><br>
 
-![jasmine](https://cdn.tutsplus.com/net/uploads/legacy/1026_jasmine/jasmine_logo.png)<br>
 Jasmine은 BDD(Behavior Driven Development) 스타일을 이용하며 많은 검증 함수를 제공해 줍니다.<br><br>
 
 ##### Test Runner
