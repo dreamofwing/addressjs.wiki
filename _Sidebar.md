@@ -8,3 +8,9 @@
 <br>
 ##### 참조 
 * [참조 사이트](참조-사이트)
+
+<br><br>
+##### Todo
+* 정적 분석
+* minify & uglify
+* continuous integration
