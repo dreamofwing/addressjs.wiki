@@ -42,13 +42,13 @@ functionName;
 // 이벤트 핸들러
 onClickEventHandler;
 
-// 불린 반환 함수
+// boolean 반환 함수
 isChekcable;
 ```
 [private]
 ```javascript
-_privateVariableName;
-_privateFunctionName;
+_privateVariable;
+_privateFunction;
 ```
 [커스텀 객체와 프로퍼티]
 ```javascript
