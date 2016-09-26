@@ -19,5 +19,5 @@ javacript test code를 수행하기 위해서는 별도의 페이지를 만든 �
 * 여러가지의 브라우저 프로세서를 띄워 테스트용 html 조작
 * 리포팅 결과 표시
 
-<br><br>
+<br>
 이 프로젝트에서는 test runner로 [Karma](https://karma-runner.github.io/0.12/index.html)를 사용할 예정이다.
