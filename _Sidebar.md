@@ -12,6 +12,6 @@
 
 <br><br>
 ##### Todo
-* 정적 분석
+* [정적 분석](정적-분석)
 * minify & uglify
 * continuous integration
