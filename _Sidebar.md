@@ -13,5 +13,5 @@
 <br><br>
 ##### Todo
 * [정적 분석](정적-분석)
-* minify & uglify
+* [minify & uglify](압축과-난독)
 * continuous integration
